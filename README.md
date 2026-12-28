@@ -2,7 +2,7 @@
 
 My notes on data analysis and machine learning, made for [Obsidian](https://obsidian.md). Each dot in the graph is a note, and each color is a topic.
 
-![Graph of the notes, with one color for each topic](images/graph-colors.png)
+<img src="images/graph-colors.png" alt="Graph of the notes, with one color for each topic" width="420">
 
 ## Open the notes in Obsidian
 
@@ -24,7 +24,9 @@ The theme and the graph colors are already set in the `.obsidian` folder.
 
 The graph follows the folders. The main note links to one overview for each topic. Each overview links to its notes.
 
-![Graph with the name of each note](images/graph-with-names.png)
+<img src="images/graph-with-names.png" alt="Graph with the name of each note" width="520">
+
+Select the picture to see it in full size.
 
 ```text
 data-atlas/
