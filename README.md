@@ -52,5 +52,3 @@ data-atlas/
 ## Acknowledgements
 
 These notes are my own summaries. They are based on the Google Advanced Data Analytics course. The labs use lightning strike data from NOAA. This is not an official course resource.
-
-The theme is [Minimal](https://github.com/kepano/obsidian-minimal) by Steph Ango (MIT License).
