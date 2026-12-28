@@ -49,6 +49,10 @@ data-atlas/
 | Green | Libraries |
 | Purple | Labs |
 
+## How to learn from this repo
+
+Focus on **statistics** and **data strategies** to understand what to do and why. Don't memorize code. Look up each function in the library cheat sheets when you need it, for example `libraries/pandas/pandas functions`.
+
 ## Acknowledgements
 
 These notes are my own summaries. They are based on the Google Advanced Data Analytics course. The labs use lightning strike data from NOAA. This is not an official course resource.
