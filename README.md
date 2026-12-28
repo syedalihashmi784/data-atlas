@@ -18,7 +18,7 @@ My notes on data analysis and machine learning, made for [Obsidian](https://obsi
 4. To see all the notes as a graph, press `Cmd+G` (Mac) or `Ctrl+G` (Windows and Linux). Zoom in to see the names.
 5. To read the notes, start at `Machine Learning notes` in the `Machine Learning` folder.
 
-The theme and the graph colors are already set in the `.obsidian` folder.
+The graph colors are already set in the `.obsidian` folder.
 
 ## How the project is structured
 
@@ -38,7 +38,7 @@ data-atlas/
 │   ├── labs/                       worked examples from the course
 │   └── assets/                     images in the notes
 ├── images/                         images in this README
-└── .obsidian/                      theme and graph colors
+└── .obsidian/                      Obsidian settings and graph colors
 ```
 
 | Color | Topic |
