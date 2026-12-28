@@ -51,7 +51,7 @@ data-atlas/
 
 ## How to learn from this repo
 
-Focus on **statistics** and **data strategies** to understand what to do and why. Don't memorize code. Look up each function in the library cheat sheets when you need it, for example `libraries/pandas/pandas functions`.
+Focus on **statistics** and **data strategies** to understand what to do and why. You don't need to know all of the libraries, and you don't need to memorize code. Look up each function in the library cheat sheets when you need it, for example `libraries/pandas/pandas functions`.
 
 ## Acknowledgements
 
