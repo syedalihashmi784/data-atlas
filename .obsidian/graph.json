@@ -1,0 +1,58 @@
+{
+  "collapse-filter": false,
+  "search": "",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": false,
+  "showOrphans": false,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "file:\"Machine Learning notes\"",
+      "color": {
+        "a": 1,
+        "rgb": 14701138
+      }
+    },
+    {
+      "query": "path:\"Machine Learning/data strategies\"",
+      "color": {
+        "a": 1,
+        "rgb": 14725458
+      }
+    },
+    {
+      "query": "path:\"Machine Learning/statistics\"",
+      "color": {
+        "a": 1,
+        "rgb": 5020648
+      }
+    },
+    {
+      "query": "path:\"Machine Learning/libraries\"",
+      "color": {
+        "a": 1,
+        "rgb": 6274922
+      }
+    },
+    {
+      "query": "path:\"Machine Learning/labs\"",
+      "color": {
+        "a": 1,
+        "rgb": 11893728
+      }
+    }
+  ],
+  "collapse-display": false,
+  "showArrow": true,
+  "textFadeMultiplier": 0,
+  "nodeSizeMultiplier": 1,
+  "lineSizeMultiplier": 1,
+  "collapse-forces": false,
+  "centerStrength": 0.183206813553046,
+  "repelStrength": 7.9244584336234,
+  "linkStrength": 1,
+  "linkDistance": 168,
+  "scale": 0.3181419128790417,
+  "close": false
+}
